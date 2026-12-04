@@ -1,0 +1,2 @@
+# Optional: Windows audio loopback for the real Visualizer (experimental, not verified on Windows yet)
+PyAudioWPatch>=0.2.12; sys_platform == "win32"
